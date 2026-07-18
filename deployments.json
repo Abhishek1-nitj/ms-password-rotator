@@ -1,0 +1,19 @@
+[
+  {
+    "id": "08a401cd-46ad-4227-9714-3de2793c0cb1",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "abhishek.nitj.002+1@gmail.com",
+    "annotations": {
+      "workers/message": "Automatic deployment on upload.",
+      "workers/triggered_by": "upload"
+    },
+    "versions": [
+      {
+        "version_id": "0a66d0cb-65e2-41cc-91f4-a79b8950387d",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-06-15T15:50:38.340332Z"
+  }
+]

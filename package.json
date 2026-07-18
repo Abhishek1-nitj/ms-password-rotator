@@ -1,0 +1,17 @@
+{
+  "name": "ms-password-rotator",
+  "private": true,
+  "type": "module",
+  "main": "desktop/main.js",
+  "scripts": {
+    "app": "electron .",
+    "cli": "node cli.js",
+    "dev": "npx --yes wrangler dev",
+    "deploy": "npx --yes wrangler deploy",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "electron": "^37.2.6",
+    "playwright": "^1.54.2"
+  }
+}

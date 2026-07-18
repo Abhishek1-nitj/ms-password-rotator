@@ -1,0 +1,52 @@
+{
+  "id": "0a66d0cb-65e2-41cc-91f4-a79b8950387d",
+  "number": 1,
+  "metadata": {
+    "created_on": "2026-06-15T15:50:38.340332Z",
+    "source": "wrangler",
+    "author_id": "9250c376dd14c8de9b10b26cb327e3bc",
+    "author_email": "abhishek.nitj.002+1@gmail.com",
+    "has_preview": false
+  },
+  "annotations": {
+    "workers/triggered_by": "upload"
+  },
+  "resources": {
+    "script": {
+      "etag": "681dd29cd0cf8b33fc354bd52615e95c730411ac082be4910c7b27c42f910b15",
+      "handlers": [
+        "fetch"
+      ],
+      "named_handlers": [
+        {
+          "name": "Rotator",
+          "handlers": [
+            "class"
+          ]
+        }
+      ],
+      "last_deployed_from": "wrangler"
+    },
+    "script_runtime": {
+      "migration_tag": "v1",
+      "compatibility_date": "2026-06-15",
+      "compatibility_flags": [
+        "nodejs_compat"
+      ],
+      "usage_model": "standard"
+    },
+    "bindings": [
+      {
+        "name": "BROWSER",
+        "type": "browser",
+        "version": 2
+      },
+      {
+        "class_name": "Rotator",
+        "name": "ROTATOR",
+        "namespace_id": "fe4c9ae420f542979300a7e806ed03b1",
+        "type": "durable_object_namespace"
+      }
+    ]
+  }
+}
